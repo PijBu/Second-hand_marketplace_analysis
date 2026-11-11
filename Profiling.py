@@ -18,6 +18,6 @@ print(summary[["column_name", "column_type", "approx_unique", "null_percentage",
 #Categorical data count
 print("Value counts for categorical columns:")
 for col in ["item_condition_id", "shipping"]:
-    counts = conn.execute(f'SELECT "{col}" AS value, COUNT(*) AS n FROM raw GROUP BY 1 ORDER BY n DESC').df()
+    counts = conn.execute(f"SELECT "{col}" AS value, COUNT(*) AS n FROM raw GROUP BY 1 ORDER BY n DESC").df()
     print(f"Column name: {col}")
     print(counts.to_string(index=False),"\n")
