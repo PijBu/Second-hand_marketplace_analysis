@@ -4,10 +4,10 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d225fb56-8946-4cdd-bbb1-a93ff50b0412" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/Second-hand_marketplace_analysis.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Second-hand_marketplace_analysis.iml" afterDir="false" />
+    <list default="true" id="d225fb56-8946-4cdd-bbb1-a93ff50b0412" name="Changes" comment="Updated notation">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/start.py" beforeDir="false" afterPath="$PROJECT_DIR$/Profiling.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Data_quality.py" beforeDir="false" afterPath="$PROJECT_DIR$/Data_quality.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Profiling.py" beforeDir="false" afterPath="$PROJECT_DIR$/Profiling.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,6 +36,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Data_quality.executor": "Run",
     "Python.Profiling.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -61,8 +62,30 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1794313221148</updated>
-      <workItem from="1794313222158" duration="7486000" />
+      <workItem from="1794313222158" duration="14134000" />
     </task>
+    <task id="LOCAL−00001" summary="Add data profiling script">
+      <option name="closed" value="true" />
+      <created>1794344341479</created>
+      <option name="number" value="LOCAL−00001" />
+      <option name="presentableId" value="LOCAL−00001" />
+      <updated>1794344341479</updated>
+    </task>
+    <task id="LOCAL−00002" summary="Add data profiling script">
+      <option name="closed" value="true" />
+      <created>1794344447692</created>
+      <option name="number" value="LOCAL−00002" />
+      <option name="presentableId" value="LOCAL−00002" />
+      <updated>1794344447692</updated>
+    </task>
+    <task id="LOCAL−00003" summary="Updated notation">
+      <option name="closed" value="true" />
+      <created>1794395858425</created>
+      <option name="number" value="LOCAL−00003" />
+      <option name="presentableId" value="LOCAL−00003" />
+      <updated>1794395858425</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -79,7 +102,13 @@
       </map>
     </option>
   </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Add data profiling script" />
+    <MESSAGE value="Updated notation" />
+    <option name="LAST_COMMIT_MESSAGE" value="Updated notation" />
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/Second_hand_marketplace_analysis$Profiling.coverage" NAME="Profiling Coverage Results" MODIFIED="1794343476901" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Second_hand_marketplace_analysis$Data_quality.coverage" NAME="Data_quality Coverage Results" MODIFIED="1794398173650" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Second_hand_marketplace_analysis$Profiling.coverage" NAME="Profiling Coverage Results" MODIFIED="1794397602770" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
