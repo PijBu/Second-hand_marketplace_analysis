@@ -49,3 +49,7 @@ odd_categories = conn.execute("""SELECT category_name, COUNT(*) AS n FROM raw
                               GROUP BY category_name ORDER BY n DESC""").df()
 print("Odd categories:")
 print(odd_categories.to_string(index=False),"\n")
+
+
+
+conn.close()

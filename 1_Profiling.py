@@ -21,3 +21,7 @@ for col in ["item_condition_id", "shipping"]:
     counts = conn.execute(f"SELECT '{col}' AS value, COUNT(*) AS n FROM raw GROUP BY 1 ORDER BY n DESC").df()
     print(f"Column name: {col}")
     print(counts.to_string(index=False),"\n")
+
+
+
+conn.close()
