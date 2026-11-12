@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d225fb56-8946-4cdd-bbb1-a93ff50b0412" name="Changes" comment="Renaming PY files">
-      <change afterPath="$PROJECT_DIR$/3_Table_building.py" afterDir="false" />
+    <list default="true" id="d225fb56-8946-4cdd-bbb1-a93ff50b0412" name="Changes" comment="Created the categories table">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Data_quality.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/3_Table_building.py" beforeDir="false" afterPath="$PROJECT_DIR$/3_Table_building.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -82,7 +81,7 @@
       <updated>1794313221148</updated>
       <workItem from="1794313222158" duration="16832000" />
       <workItem from="1794479083708" duration="506000" />
-      <workItem from="1794479630263" duration="2208000" />
+      <workItem from="1794479630263" duration="4229000" />
     </task>
     <task id="LOCAL−00001" summary="Add data profiling script">
       <option name="closed" value="true" />
@@ -119,7 +118,14 @@
       <option name="presentableId" value="LOCAL−00005" />
       <updated>1794399090822</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL−00006" summary="Created the categories table">
+      <option name="closed" value="true" />
+      <created>1794481984093</created>
+      <option name="number" value="LOCAL−00006" />
+      <option name="presentableId" value="LOCAL−00006" />
+      <updated>1794481984093</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -141,12 +147,13 @@
     <MESSAGE value="Updated notation" />
     <MESSAGE value="Data quality revision" />
     <MESSAGE value="Renaming PY files" />
-    <option name="LAST_COMMIT_MESSAGE" value="Renaming PY files" />
+    <MESSAGE value="Created the categories table" />
+    <option name="LAST_COMMIT_MESSAGE" value="Created the categories table" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Second_hand_marketplace_analysis$Data_quality.coverage" NAME="Data_quality Coverage Results" MODIFIED="1794398173650" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Second_hand_marketplace_analysis$2_Data_quality.coverage" NAME="2_Data_quality Coverage Results" MODIFIED="1794480195917" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/Second_hand_marketplace_analysis$3_Table_building.coverage" NAME="3_Table_building Coverage Results" MODIFIED="1794481816187" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Second_hand_marketplace_analysis$3_Table_building.coverage" NAME="3_Table_building Coverage Results" MODIFIED="1794483793863" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Second_hand_marketplace_analysis$1_Profiling.coverage" NAME="1_Profiling Coverage Results" MODIFIED="1794480180466" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Second_hand_marketplace_analysis$Profiling.coverage" NAME="Profiling Coverage Results" MODIFIED="1794397602770" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
