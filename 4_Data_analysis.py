@@ -86,3 +86,19 @@ print(shipping_group_cat.to_string(index=False),"\n")
 
 
 
+#Description price analysis by description type
+quary_7 = open("sql/5.1_description_type_analysis.sql").read()
+description_type_analysis = conn.execute(quary_7).df()
+print("Description price analysis by description type")
+print(description_type_analysis.to_string(index=False),"\n")
+
+#Description price analysis by length of the description
+quary_8 = open("sql/5.2_description_length_analysis.sql").read()
+description_length_analysis = conn.execute(quary_8).df()
+print("Description price analysis by description length")
+print(description_length_analysis.to_string(index=False),"\n")
+
+
+
+
+
